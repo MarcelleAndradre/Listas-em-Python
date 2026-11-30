@@ -66,6 +66,3 @@ src/
 └── styles.css     # estilos globais e tema
 ```
 
-## Licença
-
-Uso educacional. Defina a licença antes de publicar, se for o caso.
